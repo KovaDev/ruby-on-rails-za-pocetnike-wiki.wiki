@@ -2,8 +2,8 @@ Sve što Vam je potrebno za učenje osnova ruby jezika možete naći na sljedeć
 
 * Tutorijali
 
-https://www.tutorialspoint.com/ruby/
-http://ruby-for-beginners.rubymonstas.org/index.html
+  https://www.tutorialspoint.com/ruby/
+  http://ruby-for-beginners.rubymonstas.org/index.html
 
 * Online tutorijali i testovi
 
