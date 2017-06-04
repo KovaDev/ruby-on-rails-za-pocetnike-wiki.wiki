@@ -7,3 +7,11 @@ Poželjno je i da polaznici posjeduju osnovno znanje iz tehnologija kao što su 
 # Očekivanja i ciljevi:
 
 Cilj ovog kursa je da svim polaznicima pruži osnovno znanje na osnovu kojeg će moći da nastave samostalno razvijati web aplikacije u Ruby on Rails-u. Imajući u vidu da je ovaj framework jedan od najpopularnijih na tržištu, a samim tim i jedan od najtraženijih, polaznici će biti u mogućnosti da lakše dođu do zaposlenja i projekata i tako naplate svoje znanje.
+
+# Neophodni materijali/oprema:
+
+Od opreme je potrebno ponijeti samo vlastiti laptop, kompletno podešavanje okruženja za rad će biti na uvodnom predavanju.
+
+# Dodatne informacije i resursi:
+
+Svi materijali sa predavanja, testovi, kao i dodatni resursi za učenje će biti dostupni na posebnoj online platformi namjenjenoj isključivo za ovaj kurs.
